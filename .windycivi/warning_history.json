@@ -10,5 +10,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-12": {
+    "warning_count": 17,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "04:03:59 WARNING openstates: bad line: ",
+      "04:08:29 WARNING openstates: No sponsors found on bill page for HB728",
+      "04:11:43 WARNING openstates: No sponsors found on bill page for HB1074"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
